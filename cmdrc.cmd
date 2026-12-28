@@ -15,7 +15,7 @@ DOSKEY p=ping 4.2.2.1 -t
 DOSKEY gc=git commit -m $*
 DOSKEY feierabend=shutdown /f /p
 DOSKEY sleep=rundll32.exe powrprof.dll,SetSuspendState 0,1,0`
-DOSKEY restart=shutdown /r /t 0
+DOSKEY restart=shutdown /r /f /t 0
 DOSKEY unityprojects=cd /d E:\UnityProjects
 DOSKEY hub=%HOMEPATH%\Programs\UnityHubNative.exe
 
