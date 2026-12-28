@@ -145,6 +145,9 @@ if vim.fn.isdirectory(vim.fn.expand('~/NoThoughtLost')) == 1 then
 end
 vim.api.nvim_create_user_command('Md', 'set syntax=markdown', {})
 
+-- add a `ginit.vim` and have `runtime ginit.lua`
+-- nvim-qt doesn't look for a `ginit.lua`
+
 ---------------
 -- ginit.lua --
 ---------------
